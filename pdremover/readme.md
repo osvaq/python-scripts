@@ -45,7 +45,8 @@ python -m spacy download es_core_news_sm
 
 > spaCy es **opcional**. Si no está instalado, el script funciona igual (con
 > un aviso) usando solo las heurísticas; la detección de nombres en prosa
-> normal será un poco menos precisa.
+> normal será un poco menos precisa. Ver [`dependencies.md`](dependencies.md)
+> para el detalle.
 
 ---
 
