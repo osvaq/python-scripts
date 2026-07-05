@@ -1,6 +1,6 @@
 # Dependencias
 
-PDREMOVER-PA (`pdremover5.py`) corre sobre **Python 3.10 o superior**
+PDREMOVER-PA (`pdremover6hs.py`) corre sobre **Python 3.10 o superior**
 (probado en Python 3.12).
 
 ## Resumen

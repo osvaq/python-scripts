@@ -15,6 +15,15 @@ copia nueva con el sufijo `_anonimo`.
 
 ---
 
+## ⚠️ Este programa no se puede modificar
+
+Este software se distribuye para usarse **tal cual**. No está permitido
+modificar, editar ni alterar el archivo ni ninguna parte de su contenido.
+Úsalo sin cambios. Consulta los términos completos en
+[`license.txt`](license.txt).
+
+---
+
 ## Para qué sirve
 
 Para cumplir con la Ley de Protección de Datos y cuando necesitas compartir un contrato, una escritura, una demanda o cualquier documento legal sin exponer los datos personales de las partes —por ejemplo
@@ -54,16 +63,16 @@ python -m spacy download es_core_news_sm
 
 ```bash
 # Un solo documento
-python pdremover5.py contrato.docx
+python pdremover6hs.py contrato.docx
 
 # Varios archivos a la vez
-python pdremover5.py contrato1.docx demanda.txt escritura.docx
+python pdremover6hs.py contrato1.docx demanda.txt escritura.docx
 
 # Una carpeta completa (procesa todos los .docx y .txt)
-python pdremover5.py "C:/Documentos/Contratos"
+python pdremover6hs.py "C:/Documentos/Contratos"
 
 # Con comodines
-python pdremover5.py "*.docx"
+python pdremover6hs.py "*.docx"
 ```
 
 Cada documento genera su copia anonimizada junto al original:
@@ -130,4 +139,5 @@ JURÍDICA" o "CONSTANCIA DE INSCRIPCIÓN".
 
 ## Licencia
 
-Distribuido bajo la licencia MIT. Ver [`license.txt`](license.txt).
+Software propietario. Se permite su uso sin modificaciones; queda prohibido
+modificar, alterar o crear obras derivadas. Ver [`license.txt`](license.txt).

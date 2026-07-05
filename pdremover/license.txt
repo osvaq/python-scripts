@@ -1,21 +1,43 @@
-MIT License
+LICENCIA DE USO — PDREMOVER-PA
+Copyright (c) 2026 Osvaldo Quintero. Todos los derechos reservados.
 
-Copyright (c) 2026 Osvaldo Quintero
+======================================================================
+ AVISO: ESTE PROGRAMA NO SE PUEDE MODIFICAR
+======================================================================
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Este software se distribuye para usarse tal cual. Debe utilizarse sin
+cambios de ningún tipo.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+NO está permitido:
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+  1. Modificar, editar, alterar, adaptar o crear obras derivadas del
+     software ni de ninguna parte de su código.
+  2. Descompilar, desofuscar, desensamblar o aplicar ingeniería inversa
+     al software, ni intentar eludir, deshabilitar o remover el
+     mecanismo de integridad o cualquier otra protección.
+  3. Redistribuir versiones modificadas, alteradas o parcialmente
+     extraídas del software.
+
+Cualquier copia modificada o manipulada queda automáticamente fuera de
+esta licencia, no está autorizada y no cuenta con soporte alguno.
+
+SÍ está permitido:
+
+  1. Usar el software para procesar sus propios documentos.
+  2. Redistribuir el software SIN modificar, conservando este archivo
+     de licencia y el aviso de copyright intactos.
+
+----------------------------------------------------------------------
+ SIN GARANTÍA
+----------------------------------------------------------------------
+
+EL SOFTWARE SE PROPORCIONA "TAL CUAL", SIN GARANTÍA DE NINGÚN TIPO,
+EXPRESA O IMPLÍCITA, INCLUIDAS, ENTRE OTRAS, LAS GARANTÍAS DE
+COMERCIABILIDAD, IDONEIDAD PARA UN FIN DETERMINADO Y NO INFRACCIÓN. EN
+NINGÚN CASO EL AUTOR O TITULAR DEL COPYRIGHT SERÁ RESPONSABLE DE NINGUNA
+RECLAMACIÓN, DAÑO U OTRA RESPONSABILIDAD, YA SEA EN UNA ACCIÓN
+CONTRACTUAL, EXTRACONTRACTUAL O DE OTRO TIPO, DERIVADA DEL SOFTWARE O DEL
+USO U OTRO TIPO DE ACCIONES EN EL SOFTWARE.
+
+La anonimización es automática y no infalible: revise siempre el
+resultado antes de compartir cualquier documento.

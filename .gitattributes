@@ -1,0 +1,3 @@
+# El anonimizador protegido valida su propio hash byte a byte:
+# nunca debe sufrir conversion de fin de linea (romperia el sello).
+pdremover/pdremover6hs.py -text
