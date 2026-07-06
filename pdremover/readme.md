@@ -22,8 +22,7 @@ ejecución**. Si le pasas una carpeta, una lista o un comodín con más archivos
 solo se convierten los primeros 5 y el resto se omite.
 
 ¿Necesitas la **versión ilimitada**? Contacta al autor, **Osvaldo Quintero**,
-en [tradslegal.com](https://tradslegal.com) o por GitHub
-([@osvaq](https://github.com/osvaq)).
+en **tradslegal@outlook.com**.
 
 ---
 
