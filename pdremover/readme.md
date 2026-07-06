@@ -56,12 +56,7 @@ Datos que detecta y remueve:
 
 ## Instalación
 
-Requiere **Python 3.10+**. Instala las dependencias:
-
-```bash
-pip install python-docx spacy
-python -m spacy download es_core_news_sm
-```
+Requiere **Python 3.10+**. Instala las dependencias: spacy
 
 ---
 
