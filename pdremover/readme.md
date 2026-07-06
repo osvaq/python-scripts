@@ -88,6 +88,7 @@ Comportamiento en lote:
   que puedes correr el script sobre la misma carpeta las veces que quieras.
 - Ignora los temporales de Word (`~$...`).
 - Si un documento falla, lo reporta y continúa con los demás.
+- Esa es una versión de prueba limitada a 5 archivos por lote.
 
 ---
 
@@ -116,11 +117,6 @@ algo es una persona** antes de removerlo:
    anteriores se recuerdan, y si reaparecen sueltos más adelante ("el señor
    Viquez…") también se remueven. Por eso cada archivo se procesa en dos
    pasadas: una para aprender y otra para redactar.
-
-Una lista blanca de barrios y vías de Panamá (Vía España, Campo Alegre, Bella
-Vista, El Cangrejo…) evita que se confundan con nombres de personas, y un
-vocabulario registral/legal amplio impide borrar frases como "PERSONA
-JURÍDICA" o "CONSTANCIA DE INSCRIPCIÓN".
 
 ---
 
