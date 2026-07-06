@@ -101,8 +101,7 @@ La detección de **nombres** es lo más delicado —es fácil borrar de más o d
 menos— y usa un pipeline híbrido de cuatro capas que exige **evidencia de que
 algo es una persona** antes de removerlo:
 
-1. **NER de spaCy** (modelo estadístico `es_core_news_sm`): reconocimiento de
-   entidades nombradas en español. Redacta las entidades de tipo *persona* y
+1. Reconocimiento de entidades nombradas en español. Redacta las entidades de tipo *persona* y
    conserva lugares e instituciones.
 
 2. **Análisis de rachas con contexto** (reglas): recorre las secuencias de
@@ -132,8 +131,10 @@ JURÍDICA" o "CONSTANCIA DE INSCRIPCIÓN".
   frase. **Revisa siempre el resultado antes de compartirlo.**
 - Los `.doc` antiguos no son compatibles: ábrelos en Word y guárdalos como
   `.docx`.
+- Las direcciones son mejor detectadas si son dentro de la Ciudad de Panamá.
 - El script no procesa PDF ni imágenes; para documentos escaneados, primero
   pásalos por OCR a `.txt` o `.docx`.
+- Esta es una versión de prueba, la detección de nombres y cédulas no es infalible (80% aprox), revise bien el documento luego.
 
 ---
 
