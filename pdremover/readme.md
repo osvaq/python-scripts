@@ -15,6 +15,18 @@ copia nueva con el sufijo `_anonimo`.
 
 ---
 
+## Versión de prueba (límite de 5 documentos)
+
+Esta es una **versión de prueba**: procesa un máximo de **5 documentos por
+ejecución**. Si le pasas una carpeta, una lista o un comodín con más archivos,
+solo se convierten los primeros 5 y el resto se omite.
+
+¿Necesitas la **versión ilimitada**? Contacta al autor, **Osvaldo Quintero**,
+en [tradslegal.com](https://tradslegal.com) o por GitHub
+([@osvaq](https://github.com/osvaq)).
+
+---
+
 ## ⚠️ Este programa no se puede modificar
 
 Este software se distribuye para usarse **tal cual**. No está permitido
@@ -63,16 +75,16 @@ python -m spacy download es_core_news_sm
 
 ```bash
 # Un solo documento
-python pdremover6hs.py contrato.docx
+python pdremover1-trial.py contrato.docx
 
 # Varios archivos a la vez
-python pdremover6hs.py contrato1.docx demanda.txt escritura.docx
+python pdremover1-trial.py contrato1.docx demanda.txt escritura.docx
 
 # Una carpeta completa (procesa todos los .docx y .txt)
-python pdremover6hs.py "C:/Documentos/Contratos"
+python pdremover1-trial.py "C:/Documentos/Contratos"
 
 # Con comodines
-python pdremover6hs.py "*.docx"
+python pdremover1-trial.py "*.docx"
 ```
 
 Cada documento genera su copia anonimizada junto al original:
