@@ -1,6 +1,6 @@
 # PDREMOVER-PA por Osvaldo Quintero - Panamá
 
-Anonimizador de datos personales para documentos panameños. Detecta y remueve
+Anonimizador offline de datos personales para documentos panameños. Detecta y remueve
 automáticamente **nombres, cédulas de identidad, pasaportes, teléfonos,
 direcciones y correos electrónicos** de archivos Word (`.docx`) y texto
 (`.txt`), reemplazándolos por marcadores como `[NOMBRE REMOVIDO]` o
