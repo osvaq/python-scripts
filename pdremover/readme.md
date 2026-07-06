@@ -46,7 +46,7 @@ Datos que detecta y remueve:
 | Tipo | Ejemplos que reconoce |
 |------|-----------------------|
 | **Cédulas panameñas** |; también con guiones de OCR y escritas en letras ("cédula número ocho setecientos once…") |
-| **Nombres de personas** | Etiquetados ("Nombre:", "Firmado por:"), con tratamiento (Sr., Dra., Licda.), en MAYÚSCULAS o capitalizados, con iniciales ("MOHAMED M. SAKER GHOSN") |
+| **Nombres de personas** | Etiquetados ("Nombre:", "Firmado por:"), con tratamiento (Sr., Dra., Licda.), en MAYÚSCULAS o capitalizados, con iniciales |
 | **Pasaportes** | Formato `PA0345678` o precedidos de la palabra "pasaporte" |
 | **Teléfonos** | Celulares `6XXX-XXXX`, fijos `XXX-XXXX`, con o sin `+507` |
 | **Direcciones** | Calle, Avenida, Urbanización, Edificio, PH, "con domicilio en…", etc. |
@@ -62,11 +62,6 @@ Requiere **Python 3.10+**. Instala las dependencias:
 pip install python-docx spacy
 python -m spacy download es_core_news_sm
 ```
-
-> spaCy es **opcional**. Si no está instalado, el script funciona igual (con
-> un aviso) usando solo las heurísticas; la detección de nombres en prosa
-> normal será un poco menos precisa. Ver [`dependencies.md`](dependencies.md)
-> para el detalle.
 
 ---
 
@@ -113,8 +108,7 @@ algo es una persona** antes de removerlo:
 
 1. **NER de spaCy** (modelo estadístico `es_core_news_sm`): reconocimiento de
    entidades nombradas en español. Redacta las entidades de tipo *persona* y
-   conserva lugares e instituciones — por eso "Hospital San Fernando" o
-   "Vía España" sobreviven mientras un nombre propio en prosa se remueve.
+   conserva lugares e instituciones.
 
 2. **Análisis de rachas con contexto** (reglas): recorre las secuencias de
    palabras capitalizadas o en MAYÚSCULAS y solo las redacta si hay un
